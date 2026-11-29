@@ -7,21 +7,7 @@ Minesweeper for the terminal, played with the mouse or the keys. Plain Rust
 with no crates; it draws with terminal escape codes, reads keys and mouse
 reports through `stty`, and turns everything back on exit.
 
-```
- easy   medium   hard                ⚑  39   00:01
-╭────────────────────────────────────────────────╮
-│ ⚑              1              1                │
-│                1              1                │
-│             1  1              1                │
-│             1           1  1  1                │
-│             1           2                      │
-│             1  1        1  1  3                │
-│                3  1           3                │
-╰────────────────────────────────────────────────╯
-```
-
-Shut tiles are a grey checkerboard, the cursor is orange, and the numbers
-have their own colours.
+![mines: a medium board in play, with flags, numbers and the orange cursor](docs/mines.png)
 
 ## Play
 
