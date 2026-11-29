@@ -1,0 +1,13 @@
+[package]
+name = "mines"
+version = "0.1.0"
+edition = "2024"
+description = "Minesweeper for the terminal, played with the mouse or the keys"
+license = "MIT"
+publish = false
+
+[dependencies]
+
+[profile.release]
+lto = "thin"
+strip = true
