@@ -1,5 +1,8 @@
 # mines
 
+[![build](https://github.com/Gren-95/mines/actions/workflows/build.yml/badge.svg)](https://github.com/Gren-95/mines/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/v/release/Gren-95/mines)](https://github.com/Gren-95/mines/releases/latest)
+
 Minesweeper for the terminal, played with the mouse or the keys. Plain Rust
 with no crates; it draws with terminal escape codes, reads keys and mouse
 reports through `stty`, and turns everything back on exit.
@@ -40,6 +43,16 @@ The best time for each size is kept in `$XDG_STATE_HOME/mines/best`
 terminal is too narrow for that.
 
 ## Install
+
+Each [release](https://github.com/Gren-95/mines/releases/latest) has static
+Linux builds for x86_64 and aarch64:
+
+```bash
+curl -fsSL https://github.com/Gren-95/mines/releases/latest/download/mines-x86_64-unknown-linux-musl.tar.gz | tar -xz
+install -Dm755 mines-x86_64-unknown-linux-musl/mines ~/.local/bin/mines
+```
+
+Or build it:
 
 ```bash
 cargo build --release
